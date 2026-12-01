@@ -4,7 +4,7 @@ date: "2026-11-30"
 excerpt: "El miedo a lo que piensen los demás sale de un filtro que llevas puesto. Cómo funciona ese filtro, qué te cuesta y qué te queda cuando nadie espera nada de ti."
 slug: "nadie-espera-nada-de-ti"
 episodeNumber: 169
-youtubeUrl: "[PENDIENTE: URL del video en YouTube]"
+youtubeUrl: "https://www.youtube.com/watch?v=UzytumgXG6M"
 ---
 
 El miedo a lo que piensen los demás casi nunca se siente como miedo. Se siente como sentido común. Has probado varias cosas y no te quedaste con ninguna, y en cada almuerzo familiar alguien pregunta en qué andas ahora. Contestas rápido y cambias de tema.
